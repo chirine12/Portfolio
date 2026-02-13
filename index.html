@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shyrine Ourari | AI Engineer</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{
+font-family:Poppins,sans-serif;
+background:#f4f8ff;
+color:#111;
+scroll-behavior:smooth;
+line-height:1.6;
+}
+
+/* HERO */
+.hero{
+min-height:100vh;
+display:flex;
+align-items:center;
+justify-content:center;
+background:linear-gradient(135deg,#0b5ed7,#4facfe);
+color:white;
+padding:40px;
+position:relative;
+overflow:hidden;
+}
+
+.hero-content{
+display:flex;
+flex-wrap:wrap;
+gap:50px;
+max-width:1100px;
+align-items:center;
+animation:fadeUp 1.2s ease;
+}
+
+.hero img{
+width:280px;
+height:280px;
+border-radius:50%;
+object-fit:cover;
+border:6px solid white;
+box-shadow:0 25px 60px rgba(0,0,0,.3);
+transition:transform .5s;
+}
+
+.hero img:hover{
+transform:scale(1.05);
+}
+
+.hero h1{font-size:52px;font-weight:700}
+.hero p{opacity:.9;margin:12px 0;font-size:18px}
+
+.btn{
+background:white;
+color:#0b5ed7;
+padding:14px 28px;
+border-radius:30px;
+text-decoration:none;
+font-weight:600;
+display:inline-block;
+margin-top:20px;
+transition:.3s;
+}
+
+.btn:hover{
+background:#e6efff;
+transform:translateY(-3px);
+}
+
+/* SECTIONS */
+section{
+max-width:1100px;
+margin:auto;
+padding:80px 20px;
+position:relative;
+}
+
+h2{
+color:#0b5ed7;
+margin-bottom:35px;
+font-size:36px;
+position:relative;
+}
+
+h2::after{
+content:'';
+width:60px;
+height:3px;
+background:#0b5ed7;
+position:absolute;
+left:0;
+bottom:-10px;
+border-radius:2px;
+}
+
+/* CARDS */
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:30px;
+}
+
+.card{
+background:linear-gradient(145deg,#ffffff,#e6f0ff);
+padding:30px;
+border-radius:20px;
+box-shadow:0 15px 30px rgba(0,0,0,.08);
+transition:.4s;
+}
+
+.card:hover{
+transform:translateY(-10px) scale(1.02);
+box-shadow:0 25px 40px rgba(0,0,0,.15);
+}
+
+/* SKILLS */
+.skills span{
+display:inline-block;
+background:linear-gradient(135deg,#cce4ff,#e6f0ff);
+padding:10px 16px;
+margin:6px;
+border-radius:30px;
+font-size:15px;
+font-weight:500;
+transition:.3s;
+}
+
+.skills span:hover{
+transform:scale(1.1);
+}
+
+/* FOOTER */
+footer{
+background:#0b5ed7;
+color:white;
+text-align:center;
+padding:50px 20px;
+font-weight:500;
+}
+
+/* ANIMATIONS */
+.reveal{
+opacity:0;
+transform:translateY(50px);
+transition:1s ease;
+}
+
+.reveal.active{
+opacity:1;
+transform:none;
+}
+
+@keyframes fadeUp{
+from{opacity:0;transform:translateY(50px)}
+to{opacity:1;transform:none}
+}
+
+/* SECTION WAVES */
+.wave{
+position:absolute;
+bottom:0;
+left:0;
+width:100%;
+height:100px;
+background:linear-gradient(to top,#f4f8ff,transparent);
+z-index:0;
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+.hero-content{flex-direction:column;text-align:center}
+.hero img{margin-bottom:20px}
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- HERO -->
+<div class="hero">
+<div class="hero-content">
+<img src="portfolio.jpg" alt="Shyrine Ourari">
+<div>
+<h1>Shyrine Ourari</h1>
+<p>AI Engineering Master’s Student</p>
+<p>Generative AI • LLMs • RAG • Data Science</p>
+<a class="btn" href="#projects">View Projects</a>
+</div>
+</div>
+<div class="wave"></div>
+</div>
+
+<section class="reveal">
+<h2>About Me</h2>
+<p>
+Engineering student in Artificial Intelligence specializing in Generative AI, LLMs, and RAG systems.
+I build AI-powered knowledge platforms, agentic systems, and decision-support tools. Passionate about transforming unstructured data into actionable insights using AI.
+</p>
+</section>
+
+<section class="reveal">
+<h2>Experience</h2>
+<div class="grid">
+
+<div class="card">
+<b>AI & Data Science Intern</b><br><br>
+VALUE Digital Services<br><br>
+• RAG analytics systems<br>
+• Multi-agent decision tools<br>
+• ETL pipelines
+</div>
+
+<div class="card">
+<b>AI Engineer (Freelance)</b><br><br>
+Noumeo Solutions<br><br>
+• OCR + NLP automation<br>
+• Dashboards<br>
+• Knowledge extraction
+</div>
+
+<div class="card">
+<b>Software Engineering Intern</b><br><br>
+Sharing Technologies<br><br>
+• Ticketing systems<br>
+• Backend pipelines
+</div>
+</div>
+</section>
+
+<section id="projects" class="reveal">
+<h2>Projects</h2>
+<div class="grid">
+
+<div class="card">
+🏆 <b>IH​EC AI Chatbot</b><br><br>
+Multimodal LLM  System for 2000+ users
+</div>
+
+<div class="card">
+<b>SmartHire</b><br><br>
+Agentic-RAG recruitment platform
+</div>
+
+<div class="card">
+<b>Sentinel</b><br><br>
+AI Due Diligence Platform
+</div>
+
+<div class="card">
+<b>EmoSpeech</b><br><br>
+Emotion Recognition + Diffusion TTS
+</div>
+
+</div>
+</section>
+<section class="reveal">
+<h2>Achievements</h2>
+
+<div class="grid">
+
+<div class="card">
+🏆 <b>1st Place — IHEC University Hackathon</b><br><br>
+Built an AI-driven solution focusing on real-world impact using Generative AI and RAG systems.
+</div>
+
+<div class="card">
+🥈 <b>2nd Place — Deepflow Hackathon</b><br><br>
+Developed intelligent pipelines combining LLMs and data engineering for automated decision support.
+</div>
+
+<div class="card">
+🥈 <b>2nd Place — BigTech Hackathon</b><br><br>
+Designed an end-to-end AI prototype integrating agents, analytics, and deployment-ready architecture.
+</div>
+
+</div>
+</section>
+
+
+<section class="reveal">
+<h2>Skills</h2>
+<div class="card skills">
+<span>Python</span>
+<span>C++/C</span>
+<span>Machine learning</span>
+<span>Java</span>
+<span>LLMs</span>
+<span>RAG</span>
+<span>AI Agents</span>
+<span>Computer Vision </span>
+<span>LangChain</span>
+<span>PyTorch</span>
+<span>YoloV</span>
+<span>OpenCv</span>
+<span>TensorFlow</span>
+<span>FastAPI</span>
+<span>Django </span>
+<span>Docker</span>
+<span>MLflow</span>
+<span>Devops</span>
+<span>SQL</span>
+<span>Neo4j</span>
+<span>MongoDB</span>
+<span>Spark</span>
+</div>
+</section>
+
+<section class="reveal">
+<h2>Education</h2>
+<div class="grid">
+<div class="card">Exchange student — Schmalkalden University , Germany</div>
+<div class="card">Engineering student  AI & Data Science — ESPRIT</div>
+</div>
+</section>
+
+<section class="reveal">
+<h2>Languages</h2>
+<div class="card">English C1 • French C1 • German B1</div>
+</section>
+
+<footer>
+© 2026 — Shyrine Ourari
+</footer>
+
+<script>
+const reveals=document.querySelectorAll('.reveal');
+window.addEventListener('scroll',()=>{
+reveals.forEach(r=>{
+const top=r.getBoundingClientRect().top;
+if(top<window.innerHeight-100) r.classList.add('active');
+});
+});
+</script>
+
+</body>
+</html>
